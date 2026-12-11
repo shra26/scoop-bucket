@@ -1,19 +1,19 @@
 {
-    "version": "0.1.6",
+    "version": "0.1.7",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/shra26/ollama-compatibility-checker/releases/download/v0.1.6/ollama-compat_0.1.6_windows_amd64.zip",
+            "url": "https://github.com/shra26/ollama-compatibility-checker/releases/download/v0.1.7/ollama-compat_0.1.7_windows_amd64.zip",
             "bin": [
                 "ollama-compat.exe"
             ],
-            "hash": "c770f4befbfcad8719053c6fd14a070f1956599f38e09a3255153edc5145f4b0"
+            "hash": "f83ea759bcfe085f8f8a0061339f4cef1e07044accaaf8c2efbbdeec3e22a9c2"
         },
         "arm64": {
-            "url": "https://github.com/shra26/ollama-compatibility-checker/releases/download/v0.1.6/ollama-compat_0.1.6_windows_arm64.zip",
+            "url": "https://github.com/shra26/ollama-compatibility-checker/releases/download/v0.1.7/ollama-compat_0.1.7_windows_arm64.zip",
             "bin": [
                 "ollama-compat.exe"
             ],
-            "hash": "91f58b66cf4d17f6a19458c4471526fbd97d9f3196b00588d8f91cc92e501654"
+            "hash": "ad29ae17bb89e7d6357117aab5bfb1787ad728fca9ccf40b5b7252ac6056b9f8"
         }
     },
     "homepage": "https://github.com/shra26/ollama-compatibility-checker",
